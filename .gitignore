@@ -1,0 +1,10 @@
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+.terraform/
+
+*.tfplan
+crash.log
+
+modules/**/.terraform.lock.hcl
